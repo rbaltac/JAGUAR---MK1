@@ -1,23 +1,30 @@
 /*
-  System - auxilliary code for robotracer EVA-RT series
+  System - auxiliary code for the Jaguar MK1 line follower robot
 
-    Created on: Jan, 2025
-    Edited by Mauricio Tovar
-    
-  Copyright (C) 2025 EXOTIC TEAM MX
+    Created on: Nov, 2026
+    Edited by Rec
 
-  This code is the original version used in the All Chile
-  Robot Contest 2025.
+  Copyright (C) 2026 JAGUAR.
 
   This code provides a parameter edition menu and debugging
   functionalities for the robot. It allows users to modify
   key parameters, test motors and sensors, and print debugging
   information through the console.
-  
-  This code is part of the EVA-RT Github repository. See more
-  in the next link:
-  
-  https://github.com/EXOTIC-TEAM-MX/EVA-RT
+
+  This code is part of the JAGUAR repository.
+
+  This program is free software: you can redistribute it and/or modify
+  it under the terms of the GNU Affero General Public License as published
+  by the Free Software Foundation, either version 3 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  GNU Affero General Public License for more details.
+
+  You should have received a copy of the GNU Affero General Public License
+  along with this program. If not, see <https://www.gnu.org/licenses/>.
 */
 
 void parameterEditionMenu() {
